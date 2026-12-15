@@ -4,6 +4,7 @@ import android.content.Context
 import d7man.ristogreen.digital.ui.viewmodel.GameRecordViewModel
 import d7man.ristogreen.digital.ui.viewmodel.GameViewModel
 import d7man.ristogreen.digital.ui.viewmodel.PuzzleSetupViewModel
+import d7man.ristogreen.digital.ui.viewmodel.ZorbixOverlayViewModel
 import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
@@ -30,4 +31,6 @@ val viewModule = module {
             gameRecordRepository = get(),
         )
     }
+
+    viewModel { ZorbixOverlayViewModel(repository = get()) }
 }
