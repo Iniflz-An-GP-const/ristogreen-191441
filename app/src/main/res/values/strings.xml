@@ -1,7 +1,7 @@
 <resources>
 
     <!-- App -->
-    <string name="app_name" translatable="false">Ristogreen</string>
+    <string name="app_name" translatable="false">Ringospin</string>
     <string name="diril_app_logo_description">App logo</string>
 
     <!-- Common -->

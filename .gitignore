@@ -13,3 +13,14 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Signing / secrets — never commit
+keystore.properties
+*.jks
+*.keystore
+/Ristogreen/
+info.txt
+google-services.json
+/app/build
+*.aab
+*.apk

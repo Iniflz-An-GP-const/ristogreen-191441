@@ -14,10 +14,12 @@ import d7man.ristogreen.digital.ui.composable.screen.game_records.DIRILGameRecor
 import d7man.ristogreen.digital.ui.composable.screen.main_menu.DIRILMainMenuScreen
 import d7man.ristogreen.digital.ui.composable.screen.puzzle_setup.DIRILPuzzleSetupScreen
 import d7man.ristogreen.digital.ui.composable.screen.splash.DIRILSplashScreen
+import d7man.ristogreen.digital.ui.viewmodel.ZorbixOverlayViewModel
 
 @Composable
 fun AppNavHost(
     navController: NavHostController,
+    overlayViewModel: ZorbixOverlayViewModel,
     modifier: Modifier = Modifier,
 ) {
     val activity = LocalActivity.current
@@ -29,6 +31,7 @@ fun AppNavHost(
     ) {
         composable<NavRoute.Splash> {
             DIRILSplashScreen(
+                overlayViewModel = overlayViewModel,
                 onMainMenuScreenNavigation = {
                     navController.navigate(route = NavRoute.MainMenu) {
                         popUpTo(navController.graph.startDestinationId) {
